@@ -1,0 +1,31 @@
+/* src/components/ImageModal/ImageModal.module.css */
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 80vh; /* Ekran yüksekliğinin %80'ini geçmesin */
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.info {
+  margin-top: 12px;
+  color: #fff;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.info p {
+  margin: 4px 0;
+}

@@ -1,0 +1,60 @@
+.header {
+  top: 0;
+  left: 0;
+  position: sticky;
+  z-index: 1100;
+  display: flex;
+  justify-content: center; /* Formu yatayda ortalar */
+  align-items: center;     /* Formu dikeyde ortalar */
+  min-height: 64px;
+  padding: 12px 24px;
+  background-color: #3f51b5; /* Mavi renk */
+  box-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2);
+  width: 100%; /* KRİTİK: Başlığın tam ekran yayılmasını sağlar */
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: #fff; /* Beyaz kutu */
+  border-radius: 3px;
+  overflow: hidden;
+  padding-left: 10px; /* İkonun sola yapışmaması için boşluk */
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background-color: transparent; /* Arka planı şeffaf yap */
+  opacity: 0.6;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+  margin-right: 4px;
+}
+
+.button:hover {
+  opacity: 1;
+}
+
+.input {
+  display: inline-block;
+  width: 100%;
+  font: inherit;
+  font-size: 18px;
+  border: none; /* Çerçeveyi kaldır */
+  outline: none; /* Tıklayınca çıkan mavi çizgiyi kaldır */
+  padding: 8px 4px;
+  background-color: transparent;
+}
+
+.input::placeholder {
+  font: inherit;
+  font-size: 16px;
+}

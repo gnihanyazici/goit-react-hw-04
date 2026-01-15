@@ -1,0 +1,7 @@
+/* src/App.module.css */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* İçerikleri ortalar */
+  width: 100%; /* Uygulama genişliği */
+}
